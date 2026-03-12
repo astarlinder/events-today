@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "login": "Anmelden",
+    "register": "Kostenlos registrieren",
+    "logout": "Abmelden",
+    "search": "Events suchen",
+    "profile": "Mein Profil",
+    "premium": "Premium",
+    "admin": "Admin"
+  },
+  "hero": {
+    "badge": "Events jetzt verfügbar",
+    "title": "Mallorca heute:",
+    "subtitle": "Erlebe die Insel in deinem Tempo",
+    "description": "Konzerte, lokale Märkte und die besten gastronomischen Erlebnisse. Ganz Mallorca an einem Ort, täglich aktualisiert.",
+    "cta_primary": "Kostenlos starten →",
+    "cta_secondary": "Ich habe bereits ein Konto",
+    "scroll": "Mehr entdecken"
+  },
+  "stats": {
+    "events": "Verfügbare Events",
+    "towns": "Orte auf Mallorca",
+    "languages": "Sprachen",
+    "premium_price": "Premium pro Monat"
+  },
+  "categories": {
+    "title": "Nach Interessen entdecken",
+    "subtitle": "Von intimem Jazz bis zu Kunsthandwerkermärkten. Finde deinen perfekten Plan.",
+    "MUSICA": "Musik",
+    "GASTRONOMIA": "Gastronomie",
+    "CULTURA": "Kultur",
+    "MERCADILLOS": "Märkte",
+    "OCIO_NOCTURNO": "Nachtleben",
+    "DEPORTES": "Sport",
+    "FAMILIA": "Familie",
+    "OTROS": "Sonstiges"
+  },
+  "sections": {
+    "today_label": "Jetzt live",
+    "today_title": "Events für heute",
+    "weekend_label": "Vorausplanen",
+    "weekend_title": "Dieses Wochenende",
+    "see_all": "Alle anzeigen →"
+  },
+  "premium_cta": {
+    "label": "Events Today Premium",
+    "title": "Alles für 5€/Monat freischalten",
+    "description": "Exklusive Events und Rabatte bis zu 30% auf der gesamten Plattform. Jederzeit kündbar.",
+    "button": "⭐ Premium starten"
+  },
+  "search_page": {
+    "title": "Was hast du heute vor?",
+    "subtitle": "Nach Kategorie und Ort filtern, um dein nächstes Event zu finden",
+    "category_label": "Kategorie",
+    "date_label": "Datum",
+    "town_label": "Ort",
+    "all_towns": "Alle Orte",
+    "search_button": "Suchen",
+    "searching": "Suche läuft...",
+    "today": "Heute",
+    "tomorrow": "Morgen",
+    "weekend": "Dieses Wochenende",
+    "results": "{count} Event gefunden",
+    "results_plural": "{count} Events gefunden",
+    "no_results": "Keine Events mit diesen Filtern gefunden",
+    "no_results_title": "Keine Ergebnisse",
+    "no_results_sub": "Versuche einen anderen Ort oder eine andere Kategorie.",
+    "clear_filters": "Filter löschen",
+    "discover_title": "Mallorca entdecken",
+    "discover_sub": "Wähle einen Ort oder eine Kategorie und drücke Suchen."
+  },
+  "event_detail": {
+    "back": "Zurück zur Suche",
+    "description": "Beschreibung",
+    "date": "Datum",
+    "time": "Uhrzeit",
+    "place": "Ort",
+    "price": "Preis",
+    "category": "Kategorie",
+    "go_eventbrite": "Auf Eventbrite ansehen",
+    "locked_title": "Exklusives Event",
+    "locked_desc": "Werde Premium-Mitglied, um den genauen Standort und alle Details dieses Events zu sehen.",
+    "locked_cta": "Premium-Pläne ansehen",
+    "translate": "Beschreibung übersetzen",
+    "show_original": "Original anzeigen",
+    "translating": "Wird übersetzt...",
+    "translated_note": "Automatisch übersetzt",
+    "translate_error": "Übersetzungsfehler. Bitte erneut versuchen.",
+    "share_label": "Teilen",
+    "share_whatsapp": "WhatsApp",
+    "share_copy": "Link kopieren",
+    "share_copied": "Kopiert!",
+    "share_message": "Schau dir diesen tollen Plan auf Mallorca an! 🌴✨\n*{titulo}*\n📅 {fecha}\n💶 {precio}\n🔗 {url}"
+  },
+  "common": {
+    "free": "Kostenlos",
+    "premium_badge": "Premium",
+    "confirm_date": "Datum noch offen"
+  }
+}

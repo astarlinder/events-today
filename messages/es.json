@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "login": "Entrar",
+    "register": "Registrarse gratis",
+    "logout": "Salir",
+    "search": "Buscar eventos",
+    "profile": "Mi perfil",
+    "premium": "Premium",
+    "admin": "Admin"
+  },
+  "hero": {
+    "badge": "eventos disponibles ahora mismo",
+    "title": "Mallorca hoy:",
+    "subtitle": "Vive la isla a tu ritmo",
+    "description": "Conciertos, mercadillos locales y los mejores planes gastronómicos. Todo Mallorca en un solo lugar, actualizado cada día.",
+    "cta_primary": "Empezar gratis →",
+    "cta_secondary": "Ya tengo cuenta",
+    "scroll": "Descubre más"
+  },
+  "stats": {
+    "events": "Eventos disponibles",
+    "towns": "Pueblos de Mallorca",
+    "languages": "Idiomas",
+    "premium_price": "Premium al mes"
+  },
+  "categories": {
+    "title": "Explora por intereses",
+    "subtitle": "Desde jazz íntimo hasta mercadillos de artesanos. Encuentra tu plan perfecto.",
+    "MUSICA": "Música",
+    "GASTRONOMIA": "Gastronomía",
+    "CULTURA": "Cultura",
+    "MERCADILLOS": "Mercadillos",
+    "OCIO_NOCTURNO": "Fiesta",
+    "DEPORTES": "Deporte",
+    "FAMILIA": "Familia",
+    "OTROS": "Otros"
+  },
+  "sections": {
+    "today_label": "En directo",
+    "today_title": "Eventos para hoy",
+    "weekend_label": "Planifica",
+    "weekend_title": "Este fin de semana",
+    "see_all": "Ver todos →"
+  },
+  "premium_cta": {
+    "label": "Events Today Premium",
+    "title": "Accede a todo por 5€/mes",
+    "description": "Eventos exclusivos y descuentos de hasta el 30% en toda la plataforma. Cancela cuando quieras.",
+    "button": "⭐ Empezar Premium"
+  },
+  "search_page": {
+    "title": "¿Qué plan tienes hoy?",
+    "subtitle": "Filtra por categoría y pueblo para encontrar tu próximo evento",
+    "category_label": "Categoría",
+    "date_label": "Fecha",
+    "town_label": "Pueblo",
+    "all_towns": "Todos los pueblos",
+    "search_button": "Buscar",
+    "searching": "Buscando...",
+    "today": "Hoy",
+    "tomorrow": "Mañana",
+    "weekend": "Este finde",
+    "results": "{count} evento encontrado",
+    "results_plural": "{count} eventos encontrados",
+    "no_results": "No se encontraron eventos con estos filtros",
+    "no_results_title": "Sin resultados",
+    "no_results_sub": "Prueba con otro pueblo o categoría diferente.",
+    "clear_filters": "Limpiar filtros",
+    "discover_title": "Descubre Mallorca",
+    "discover_sub": "Selecciona un pueblo o categoría y pulsa Buscar."
+  },
+  "event_detail": {
+    "back": "Volver a la búsqueda",
+    "description": "Descripción",
+    "date": "Fecha",
+    "time": "Hora",
+    "place": "Lugar",
+    "price": "Precio",
+    "category": "Categoría",
+    "go_eventbrite": "Ver en Eventbrite",
+    "locked_title": "Evento exclusivo",
+    "locked_desc": "Hazte Premium para ver la ubicación exacta y todos los detalles de este evento.",
+    "locked_cta": "Ver planes Premium",
+    "translate": "Traducir descripción",
+    "show_original": "Ver original",
+    "translating": "Traduciendo...",
+    "translated_note": "Traducido automáticamente",
+    "translate_error": "Error al traducir. Inténtalo de nuevo.",
+    "share_label": "Compartir",
+    "share_whatsapp": "WhatsApp",
+    "share_copy": "Copiar enlace",
+    "share_copied": "¡Copiado!",
+    "share_message": "¡Mira este planazo en Mallorca! 🌴✨\n*{titulo}*\n📅 {fecha}\n💶 {precio}\n🔗 {url}"
+  },
+  "common": {
+    "free": "Gratis",
+    "premium_badge": "Premium",
+    "confirm_date": "Fecha por confirmar"
+  }
+}

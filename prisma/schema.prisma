@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Usuario {
+  id        Int      @id @default(autoincrement())
+  dni       String   @unique
+  nombre    String   @unique
+  apellidos String
+  email     String   @unique
+  password  String
+  premium   Boolean  @default(false)
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+}
+
+model Evento {
+  id          Int       @id @default(autoincrement())
+  titulo      String
+  foto        String?
+  descripcion String
+  precio      String
+  hora        String
+  fecha       DateTime
+  categoria   Categoria
+  llegar      String?
+  isPremium   Boolean   @default(false)
+  puebloId    Int
+  pueblo      Pueblo    @relation(fields: [puebloId], references: [id])
+}
+
+model Pueblo {
+  id      Int      @id @default(autoincrement())
+  nombre  String
+  eventos Evento[]
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum Categoria {
+  MUSICA
+  GASTRONOMIA
+  CULTURA
+  MERCADILLOS
+  OCIO_NOCTURNO
+  DEPORTES
+  FAMILIA
+  OTROS
+}
