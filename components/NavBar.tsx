@@ -9,8 +9,7 @@ export default function NavBar() {
   const { data: session } = useSession()
   const pathname = usePathname()
   const t = useTranslations('nav')
-  const isPremium = (session?.user as any)?.premium as boolean
-  const isAdmin   = (session?.user as any)?.role === 'ADMIN'
+  const isAdmin = (session?.user as any)?.role === 'ADMIN'
   const name = session?.user?.name ?? ''
   const currentLang = typeof document !== 'undefined'
     ? document.cookie.match(/locale=([^;]+)/)?.[1] ?? 'es'
@@ -40,18 +39,12 @@ export default function NavBar() {
         {/* Nav links */}
         <nav className="hidden sm:flex items-center gap-6">
           {navLink('/busqueda', t('search'))}
-          {!isPremium && navLink('/premium', t('premium'))}
           {isAdmin && navLink('/admin', t('admin'))}
         </nav>
 
         {/* Right side */}
         <div className="flex items-center gap-3 ml-auto">
           <LangSwitcher current={currentLang} />
-          {isPremium && (
-            <span className="hidden sm:flex items-center gap-1 bg-amber-50 border border-amber-200 text-amber-700 text-xs font-bold px-2.5 py-1 rounded-full">
-              ⭐ Premium
-            </span>
-          )}
 
           {/* Avatar */}
           <div className="flex items-center gap-2.5">
@@ -60,15 +53,6 @@ export default function NavBar() {
             </div>
             <span className="hidden sm:block text-sm font-semibold text-slate-700">{name}</span>
           </div>
-
-          {!isPremium && (
-            <Link
-              href="/premium"
-              className="hidden sm:inline-flex items-center gap-1 bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition-colors"
-            >
-              ⭐ Hacerse Premium
-            </Link>
-          )}
 
           <button
             onClick={() => signOut({ callbackUrl: '/' })}

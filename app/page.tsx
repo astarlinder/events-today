@@ -50,7 +50,6 @@ export default async function LandingPage() {
     { value: `${totalEventos}+`, label: t('stats.events') },
     { value: `${totalPueblos}`,  label: t('stats.towns') },
     { value: '3',                label: t('stats.languages') },
-    { value: '5€',               label: t('stats.premium_price') },
   ]
 
   return (
@@ -216,16 +215,6 @@ export default async function LandingPage() {
           </div>
         </section>
       )}
-
-      {/* ── PREMIUM CTA ──────────────────────────────────── */}
-      <section className="bg-gradient-to-r from-orange-600 to-orange-500 py-20 px-6 text-center">
-        <p className="text-orange-100/80 text-sm font-semibold uppercase tracking-widest mb-3">{t('premium_cta.label')}</p>
-        <h2 className="text-3xl sm:text-4xl font-extrabold mb-3">{t('premium_cta.title')}</h2>
-        <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto">{t('premium_cta.description')}</p>
-        <Link href="/register" className="inline-flex items-center gap-2 bg-white text-orange-600 font-bold px-8 py-3.5 rounded-xl hover:bg-orange-50 transition-colors text-base">
-          {t('premium_cta.button')}
-        </Link>
-      </section>
 
       {/* ── FOOTER ───────────────────────────────────────── */}
       <footer className="bg-slate-950 border-t border-slate-800 py-10 px-6">

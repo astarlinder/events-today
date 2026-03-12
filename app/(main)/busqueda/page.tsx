@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useTranslations } from 'next-intl'
 import NavBar from '@/components/NavBar'
 import EventCard from '@/components/EventCard'
-import PremiumBanner from '@/components/PremiumBanner'
+
 
 const CATEGORIAS = [
   { value: 'MUSICA',        icon: '🎵' },
@@ -57,8 +57,6 @@ export default function BusquedaPage() {
   const [fechaCustom, setFechaCustom] = useState('')
   const [loading, setLoading]       = useState(false)
   const [searched, setSearched]     = useState(false)
-
-  const isPremium = (session?.user as any)?.premium as boolean
 
   const currentLang = typeof document !== 'undefined'
     ? document.cookie.match(/locale=([^;]+)/)?.[1] ?? 'es'
@@ -251,8 +249,6 @@ export default function BusquedaPage() {
 
       {/* Results */}
       <div className="max-w-7xl mx-auto px-6 py-8 space-y-6">
-        {!isPremium && <PremiumBanner />}
-
         {/* Loading skeletons */}
         {loading && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
@@ -312,7 +308,7 @@ export default function BusquedaPage() {
         {!loading && eventos.length > 0 && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 animate-fade-in">
             {eventos.map(ev => (
-              <EventCard key={ev.id} evento={ev} isPremiumUser={isPremium} />
+              <EventCard key={ev.id} evento={ev} />
             ))}
           </div>
         )}

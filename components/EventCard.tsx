@@ -19,7 +19,6 @@ interface Evento {
 
 interface Props {
   evento: Evento
-  isPremiumUser: boolean
 }
 
 const CAT_GRADIENTS: Record<string, string> = {
@@ -38,16 +37,10 @@ const CAT_ICONS: Record<string, string> = {
   OCIO_NOCTURNO: '🎉', DEPORTES: '🚴', FAMILIA: '👨‍👩‍👧', OTROS: '📅',
 }
 
-const DISCOUNTS = [10, 15, 20, 25, 30]
-
-export default function EventCard({ evento, isPremiumUser }: Props) {
+export default function EventCard({ evento }: Props) {
   const [imgError, setImgError] = useState(false)
   const tCat = useTranslations('categories')
   const tCommon = useTranslations('common')
-
-  const discount = isPremiumUser && evento.isPremium
-    ? DISCOUNTS[evento.id % DISCOUNTS.length]
-    : null
 
   const fecha = new Date(evento.fecha)
   const fechaStr = isNaN(fecha.getTime())
@@ -87,11 +80,6 @@ export default function EventCard({ evento, isPremiumUser }: Props) {
           <span className={`text-xs font-semibold px-2.5 py-1 rounded-full cat-${evento.categoria}`}>
             {catLabel}
           </span>
-          {evento.isPremium && (
-            <span className="bg-amber-400 text-amber-900 text-xs font-bold px-2 py-1 rounded-full">
-              ⭐ {tCommon('premium_badge')}
-            </span>
-          )}
         </div>
 
         {/* Price overlay on bottom */}
@@ -99,11 +87,6 @@ export default function EventCard({ evento, isPremiumUser }: Props) {
           <span className="bg-white/90 backdrop-blur text-slate-900 font-bold text-sm px-2.5 py-1 rounded-lg">
             {evento.precio}
           </span>
-          {discount && (
-            <span className="ml-1.5 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-lg">
-              −{discount}%
-            </span>
-          )}
         </div>
       </div>
 
